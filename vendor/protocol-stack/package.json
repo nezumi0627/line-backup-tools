@@ -1,0 +1,29 @@
+{
+  "name": "@vyline/protocol",
+  "version": "0.1.0-vendored",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./stack": "./client/mod.ts",
+    "./stack/assert": "./assert.ts",
+    "./stack/base": "./base/mod.ts",
+    "./stack/storage": "./base/storage/mod.ts",
+    "./stack/thrift": "./base/thrift/mod.ts",
+    "./stack/base/e2ee": "./base/e2ee/mod.ts"
+  },
+  "dependencies": {
+    "@vyline/line-types": "workspace:*",
+    "@vyline/loose-types": "workspace:*",
+    "@noble/ciphers": "^2.2.0",
+    "@noble/curves": "^2.3.0",
+    "@noble/hashes": "^2.3.0",
+    "crypto-js": "^4.2.0",
+    "curve25519-js": "^0.0.4",
+    "node-bignumber": "^1.2.2",
+    "node-int64": "^0.4.0",
+    "opusscript": "^0.1.1",
+    "thrift": "^0.23.0",
+    "tweetnacl": "^1.0.3",
+    "undici": "^7.0.0"
+  }
+}
